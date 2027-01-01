@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "pitlane.plface",
+      "name": "Пит-лейн",
+      "size": 7153,
+      "sha256": "664082f4900342a1a7d65df4530ea6c4eddadf76a2e6ed895a9107594634f8e7"
+    },
+    {
+      "file": "dawn.plface",
+      "name": "Рассвет",
+      "size": 3138,
+      "sha256": "3a3d002d41ba886b37e7a76fe5b9cf0f3d5d7853bdd56da3f002b9cbef89d2bb"
+    },
+    {
+      "file": "studio.plface",
+      "name": "Студия",
+      "size": 7699,
+      "sha256": "e32a5855fe32274c0d93e5bfc083a99b764c403932d215662709d70f24f48198"
+    },
+    {
+      "file": "pulse.plface",
+      "name": "Пульс",
+      "size": 6325,
+      "sha256": "01757530a58c2652a94a870d45f4a4494a4585f38bdc4d8ab9c3b2dbfe729352"
+    }
+  ]
+}
